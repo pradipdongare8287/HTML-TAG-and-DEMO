@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+	
+	<title>Form tag</title>
+</head>
+<body>
+
+<form action="path" method="grt|post" enctype="multipal/form-data">
+<fieldset>
+	<legend>Personal information</legend>
+	<lable>Name:-</lable>
+	<input type="text" name="name" value="Pradip Donagre" readonly><br><br>
+	<lable>Email:-</lable>
+	<input type="Email" name="Email" value="pradipdonagre995@gmail.com" required disabled><br><br>
+	<lable>Mobile</lable>
+	<input type="number" name="mobile number" value="9561898287" required autocomplete="off">
+	<lable>DOB</lable>
+	<input type="date" name="DOB" required>
+	<label>Gender</label>
+	<input type="radio" name="Gender" value="male" checked><b>male</b>
+	<input type="radio" name="Gender" value="female"><b>female</b><br><br>
+	<label>photo:-</label>
+	<input type="file" name="photo" accept="jpg">
+
+	<button type="Submit">Submit</button>
+</fieldset>
+
+
+</form>
+<form>
+	<fieldset>
+		<legend>Address, Cource, Submit</legend>
+		<lable>State</lable>
+		<select name="State">
+			<option>Choose</option>
+			<option selected>Maharashtra</option>
+			<option>Raj</option>
+			<option>Guj</option>
+		</select>
+		<br><br>
+		<lable>Full Address:-</lable>
+		<textarea name="Address" autofocus rows="2" cols="6"></textarea>
+		<br><br>
+		<label>Pincode:-</label>
+		<input type="number" name="Pincode" value="413201" required min="111111" max="999999">
+		<label>Tech name:-</label>
+		<input type="checkbox"name="box1" value="HTML" checked><b>HTML</b>
+		<input type="checkbox"name="box2" value="CSS"><b>CSS</b>
+		<input type="checkbox"name="box3" value="Js"><b>Js</b>
+		<br><br>
+		<lable>Username</lable>
+		<input type="text" name="Username" value="pradipdongare8287" required minlength="8" maxlength="10">
+		<label>Password</label>
+		<input type="Password" name="Password" value="123" pattern=""><br><br>
+		<input type="reset">
+		<input type="Submit">
+
+		<button type="login">Empty</button>
+		<button type="Submit">Save</button>
+		<button type="button">Button</button>
+		
+	</fieldset>
+</form>
+
+
+
+</body>
+</html>
